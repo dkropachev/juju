@@ -1,0 +1,1 @@
+/extra/dkropachev/juju/pkg/tools/investigate/benchmark/fixtures/rust_project/target/debug/test_project: /extra/dkropachev/juju/pkg/tools/investigate/benchmark/fixtures/rust_project/src/main.rs /extra/dkropachev/juju/pkg/tools/investigate/benchmark/fixtures/rust_project/src/service.rs /extra/dkropachev/juju/pkg/tools/investigate/benchmark/fixtures/rust_project/src/storage.rs
